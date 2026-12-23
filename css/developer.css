@@ -1,0 +1,50 @@
+/* ================= DESARROLLADOR ================= */
+
+.developer-section {
+  padding: 40px 20px 80px;
+}
+
+.developer-card {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 40px;
+  text-align: center;
+  background: rgba(30, 41, 59, 0.5);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.developer-name {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.developer-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+/* .social-item viene de contact.css */
+.developer-links .social-item {
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 768px) {
+  .developer-card {
+    padding: 30px 20px;
+  }
+
+  .developer-links {
+    flex-direction: column;
+  }
+
+  .developer-links .social-item {
+    gap: 10px;
+    padding: 15px 12px;
+    font-size: 0.95rem;
+  }
+}
